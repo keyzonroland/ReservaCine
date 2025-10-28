@@ -1,6 +1,6 @@
-# Gestión de Reservas en un Cine
+# ReservaCine
 
-Proyecto de ejemplo para gestionar reservas de asientos en una sala de cine usando JavaScript, HTML y CSS.
+Gestión de Reservas en un Cine — proyecto de ejemplo para gestionar reservas de asientos en una sala de cine usando JavaScript, HTML y CSS.
 
 Contenido:
 
@@ -31,7 +31,7 @@ Mejoras incluidas
 - Reservas de grupo: puedes especificar un tamaño de grupo y reservar el bloque contiguo óptimo disponible.
 - Persistencia: el estado de reservas se guarda en `localStorage` (clave `reservaCine_state_v1`) para conservar reservas entre recargas.
 
-Intento de publicar en GitHub
+Publicar en GitHub
 
 Para subir a GitHub desde la carpeta del proyecto puedes ejecutar:
 
